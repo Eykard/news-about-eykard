@@ -1,0 +1,16 @@
+{
+  "name": "news-about-eykard",
+  "version": "2.0.0",
+  "description": "News about Eykard — Portal Editorial de Noticias Tecnológicas y Globales con NewsData.io, Vercel Serverless y TTS Multiidioma",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Eykard Onassis De Los Santos Bautista",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
